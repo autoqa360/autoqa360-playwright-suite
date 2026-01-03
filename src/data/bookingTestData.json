@@ -1,0 +1,24 @@
+{
+    "CreateBooking": {
+        "firstname": "Test",
+        "lastname": "User",
+        "totalprice": 200,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2018-01-01",
+            "checkout": "2019-01-01"
+        },
+        "additionalneeds": "Booking Created"
+    },
+    "UpdateBooking": {
+        "firstname": "Edit Test",
+        "lastname": "Automation",
+        "totalprice": 111,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2018-01-01",
+            "checkout": "2019-01-01"
+        },
+        "additionalneeds": "Booking Updated"
+    }
+}

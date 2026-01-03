@@ -1,0 +1,120 @@
+
+## ✅ **Playwright Automation Framework Setup Guide**
+
+### 📦 **Step-by-Step Installation**
+
+#### **1. Install the Playwright Plugin (VS Code)**
+- Open **Visual Studio Code**.
+- Navigate to **Extensions** (`Ctrl+Shift+X` / `Cmd+Shift+X`).
+- Search for **Playwright Test for VS Code**.
+- Click **Install**.
+
+#### **2. Use Command Palette to Install Playwright**
+- Open the **Command Palette** (`Ctrl+Shift+P` / `Cmd+Shift+P`).
+- Type and select: `Test: Install Playwright`.
+
+#### **3. Choose Browsers to Install**
+- A dialog will appear.
+- Select desired browsers: **Chromium**, **Firefox**, **WebKit**.
+- Click **OK** to proceed.
+
+#### **4. Run Your First Test**
+- Open the **Terminal** (`Ctrl+` / `Cmd+`).
+- Run:
+  ```bash
+  npx playwright test
+  ```
+
+#####################################################################################################################################
+
+## 🗂️ **Recommended Project Structure**
+
+Create a modular folder structure for scalability and maintainability:
+
+mkdir -p src/tests
+mkdir -p src/pages
+mkdir -p src/utils
+mkdir -p src/config
+mkdir -p src/api
+mkdir -p src/reporting
+mkdir -p src/logging
+mkdir -p src/data
+
+### 📁 Folder Breakdown
+- `tests`: Test cases.
+- `pages`: Page Object Models.
+- `utils`: Helper functions.
+- `config`: Configuration files.
+- `api`: API test logic.
+- `reporting`: Custom reporting.
+- `logging`: Logging utilities.
+- `data`: Test data.
+
+#####################################################################################################################################
+
+## ⚙️ **Playwright Configuration**
+
+Update your `playwright.config.ts`:
+
+```ts
+import { defineConfig } from '@playwright/test';
+
+export default defineConfig({
+  testDir: './src/tests',
+  // Add other configurations as needed
+});
+```
+
+#####################################################################################################################################
+
+## 🌐 **Browser Engine Location**
+
+To locate installed browser engines:
+
+- Navigate to:
+  ```
+  C:\Users\<YourUsername>\AppData\Local\ms-playwright
+  ```
+- Or run:
+  ```bash
+  npx playwright install
+  ```
+
+---
+#####################################################################################################################################
+
+## 🧾 **Logging Setup**
+
+Install logging libraries:
+
+```bash
+npm install winston winston
+npm install winston moment-timezone
+```
+
+Use `winston` for structured logs and `moment-timezone` for timestamp formatting.
+
+#####################################################################################################################################
+
+
+Allure-Report:
+ ['allure-playwright'], // Config in playwright.config.ts file
+
+cmd:
+npm install -D allure-playwright
+allure generate allure-results --clean -o allure-report 
+allure open allure-report
+
+
+ npm i -D @playwright/test allure-playwright
+
+ #####################################################################################################################################
+ Env file setup:
+
+ npm install dotenv --save
+
+ Then confirm dependency in package.json file.
+
+ use below comond to change featch data from .env.qa file
+echo %NODE_ENV% qa
+
